@@ -29,7 +29,7 @@ with c1:
     )
 with c2:
     st.subheader("2. NPWP penjual")
-    seller_in = st.text_input("NPWP penjual (16 digit)", placeholder="0020167250046000", max_chars=24)
+    seller_in = st.text_input("NPWP penjual (16 digit)", placeholder="0000000000000000", max_chars=24)
 with c3:
     st.subheader("3. CSV e-Faktur")
     csv_file = st.file_uploader("File CSV e-Faktur", type=["csv"], key="csv")
